@@ -1,8 +1,8 @@
-# PulseAI Prep- AI Powered Interview Assistant 
+# PulseAI Prep — Voice-Based Interview Practice
 
-<img width="1903" height="967" alt="image" src="https://github.com/user-attachments/assets/5b7181f0-2bd2-4c89-a5e1-3b528cc4f0ef" />
+<img width="1903" height="967" alt="Application screenshot" src="https://github.com/user-attachments/assets/5b7181f0-2bd2-4c89-a5e1-3b528cc4f0ef" />
 
-**Practice real interviews with AI-powered practice and instant feedback.**  
+**Practice interviews with a conversational AI assistant and receive structured feedback.**  
 This platform helps candidates prepare for interviews by simulating live sessions with an AI interviewer and providing detailed performance analysis.
 
 
@@ -40,6 +40,8 @@ This platform helps candidates prepare for interviews by simulating live session
 
 
 ## Features
+
+AI feedback is intended for practice and reflection, not an official assessment of employability or a guarantee of interview outcomes.
 
 ### Authentication
 - Sign up with your details to create an account.  
@@ -147,7 +149,7 @@ The design for this project was first prototyped in Figma.
 
 ### 1. Clone & Install
 ```bash
-git clone https://github.com/TuShArBhArDwA/PulseAI
+git clone https://github.com/minianon/PulseAI
 cd PulseAI
 npm install
 ```
