@@ -6,7 +6,6 @@
 This platform helps candidates prepare for interviews by simulating live sessions with an AI interviewer and providing detailed performance analysis.
 
 
-
 🌐 Live Demo: [Deployed Site](https://ai-interview-platform-pink.vercel.app/)
 
 
@@ -36,7 +35,6 @@ This platform helps candidates prepare for interviews by simulating live session
 
 
 ---
-
 
 
 ## Features
@@ -131,7 +129,6 @@ The design for this project was first prototyped in Figma.
 🔗 Figma Design: [View Design](https://www.figma.com/design/6BcssTD1cY8k0vCaxccGLL/PulseAI-Prep?node-id=2-2&t=RKX50xQv1kFbrAFI-1)
 
 
-
 ---
 
 ## Tech Stack
@@ -196,9 +193,6 @@ Video:
 https://github.com/user-attachments/assets/47ea40f3-0f25-4667-9bd9-0b329a23cf12
 
 
-
-
-
 ---
 
 ## Design docs
@@ -214,7 +208,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## Contact
-**Find me everywhere →** [link.minianon.in/tusharbhardwaj](https://link.minianon.in/tusharbhardwaj)
+## About the maintainer
 
-If my work helps you, you can support it on [GitHub Sponsors](https://github.com/sponsors/minianon) · [Buy me a chai](https://buymeachai.ezee.li/minianon).
+I'm [Tushar Bhardwaj](https://minianon.in), known online as Mini Anon. I share developer resources, build products, and mentor developers.
+
+[Portfolio](https://minianon.in) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon)
+
+[Learning resources and mentorship](https://topmate.io/tusharbhardwaj) · [GitHub Sponsors](https://github.com/sponsors/minianon) · [Buy me a chai](https://buymeachai.ezee.li/minianon)
